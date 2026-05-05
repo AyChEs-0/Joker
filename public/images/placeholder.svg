@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#1a0505"/>
+  <rect x="2" y="2" width="796" height="446" fill="none" stroke="#d4183d" stroke-width="2" stroke-dasharray="12,6" opacity="0.4"/>
+  <text x="400" y="210" font-family="monospace" font-size="14" fill="#d4183d" opacity="0.5" text-anchor="middle">IMATGE NO DISPONIBLE</text>
+  <text x="400" y="235" font-family="monospace" font-size="11" fill="#d4183d" opacity="0.3" text-anchor="middle">Afegeix la captura a public/images/</text>
+</svg>
